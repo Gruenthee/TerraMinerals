@@ -18,3 +18,4 @@ Die Variablen [Preis, Produktion, Reserven] sind simuliert.
 - Baseline (sagt immer „keine Störung" voraus)
 - Random Forest
 - Logistische Regression
+
