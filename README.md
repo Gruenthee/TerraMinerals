@@ -3,7 +3,7 @@
 Projektarbeit im Modul Data Science im Rahmen einer Weiterbildung bei DigEthic Digital Business School
 
 ## Ziel
-Die Projektarbeit befasste sich mit der Erkennung seltener Störungen mit Anomalie-Verfahren.
+Die Projektarbeit befasste sich mit der Vorhersage von Versorgungsstörungen kritischer Mineralien.
 
 
 ## Daten
@@ -15,7 +15,5 @@ Die Variablen [Preis, Produktion, Reserven] sind simuliert.
 
 ## Methoden
 - Baseline (sagt immer „keine Störung" voraus)
-- Isolation Forest
-- Autoencoder (PyTorch), Schwelle am 93. Perzentil des Trainingsfehlers
 - Random Forest
 - Logistische Regression
