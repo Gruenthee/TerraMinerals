@@ -1,6 +1,7 @@
-# Vorhersage von Versorgungsstörungen kritischer Mineralien mithilfe maschinellen Lernens: Eine simulierte Fallstudie zur TerraMinerals AG auf Basis des Critical Minerals & Rare Earths Datensatzes (2015–2026)
+# Anomalieerkennung in Lieferkettenrisikoprofilen kritischer Minerale mit Autoencoder und Isolation Forest: Ein datenbasiertes Frühwarnsystem für die TerraMinerals AG auf Basis des Critical Minerals & Rare Earths Datensatzes (2015–2026)
 
-Projektarbeit im Modul Data Science im Rahmen einer Weiterbildung bei DigEthic Digital Business School
+
+Projektarbeit im Modul AI Engineering im Rahmen einer Weiterbildung bei DigEthic Digital Business School
 
 ## Ziel
 Die Projektarbeit befasste sich mit der Vorhersage von Versorgungsstörungen kritischer Mineralien.
@@ -15,5 +16,10 @@ Die Variablen [Preis, Produktion, Reserven] sind simuliert.
 
 ## Methoden
 - Baseline (sagt immer „keine Störung" voraus)
+<<<<<<< HEAD
 - Random Forest
 - Logistische Regression
+=======
+- Isolation Forest
+- Autoencoder (PyTorch), Schwelle am 93. Perzentil des Trainingsfehlers
+>>>>>>> 744a81705328897a7c64f666cf1c91c16515d0ff
